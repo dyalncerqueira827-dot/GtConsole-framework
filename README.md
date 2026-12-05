@@ -5,11 +5,9 @@ O **GTConsole** é um console open source, leve e personalizável, desenvolvido 
 O projeto busca oferecer uma experiência simples, rápida e organizada, permitindo centralizar diferentes ferramentas em uma única interface de console.
 
 ---
-
 <div align="center">
-  <img src="https://github.com/dyalncerqueira827-dot/GtConsole-framework/blob/main/GTconsole-screeshot.png" width="700px" alt="Captura de tela do GTConsole" />
+  <img src="https://raw.githubusercontent.com/dyalncerqueira827-dot/GtConsole-framework/main/GTconsole-screeshot.png" width="700" alt="Captura de tela do GTConsole" />
 </div>
-
 ---
 
 ## 📦 Download e instalação
