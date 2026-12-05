@@ -48,16 +48,25 @@ tar -xzf GTConsole-*.tar.gz
 cd GTConsole-*
 ```
 
-### 3. Dê permissão de execução ao arquivo
+### 3. Instale o GTConsole
+
+O `install.sh` instala as ferramentas usadas pelo GTConsole (detecta a distro automaticamente) e registra os comandos no sistema.
 
 ```bash
-chmod +x GTconsole.py
+chmod +x install.sh
+./install.sh
 ```
 
 ### 4. Execute o GTConsole
 
+Abra um novo terminal e use qualquer um dos comandos:
+
 ```bash
-python3 GTconsole.py
+gtc
+GTC
+gtconsole
+GTconsole
+GTCONSOLE
 ```
 
 ---
@@ -67,17 +76,25 @@ python3 GTconsole.py
 Para versões distribuídas em `.zip`:
 
 ```bash
-unzip GTConsole-*.zip && cd GTConsole-* && chmod +x GTconsole.py && python3 GTconsole.py
+unzip GTConsole-*.zip && cd GTConsole-* && chmod +x install.sh && ./install.sh
 ```
 
 Para versões distribuídas em `.tar.gz`:
 
 ```bash
-tar -xzf GTConsole-*.tar.gz && cd GTConsole-* && chmod +x GTconsole.py && python3 GTconsole.py
+tar -xzf GTConsole-*.tar.gz && cd GTConsole-* && chmod +x install.sh && ./install.sh
 ```
 
 ---
 
-## 🛠️ Instalação completa (recomendada)
+## 🐧 Distros suportadas
 
-O `install.sh` instala as ferramentas usadas pelo GTConsole
+Debian, Ubuntu, Kali, Parrot, Linux Mint, Pop!_OS, Arch, CachyOS, Manjaro, EndeavourOS, Garuda, Fedora, RHEL, CentOS, Rocky, AlmaLinux e NixOS (com instruções declarativas).
+
+---
+
+## 📋 Requisitos
+
+- Python 3
+- Um terminal compatível com a execução de aplicações Python
+- `sudo` (para instalar as ferramentas pelo `install.sh`)
