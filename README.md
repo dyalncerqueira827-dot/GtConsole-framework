@@ -6,7 +6,7 @@ O projeto busca oferecer uma experiência simples, rápida e organizada, permiti
 
 ---
 <div align="center">
-  <img src="https://raw.githubusercontent.com/dyalncerqueira827-dot/GtConsole-framework/main/GTconsole-screeshot.png" width="700" alt="Captura de tela do GTConsole" />
+  <img src="https://raw.githubusercontent.com/dyalncerqueira827-dot/GtConsole-framework/main/demostra%C3%A7%C3%A3o%20GTCONSOLE.PNG" width="700" alt="Captura de tela do GTConsole" />
 </div>
 ---
 
