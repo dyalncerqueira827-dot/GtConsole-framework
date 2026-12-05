@@ -22,6 +22,14 @@ Após baixar o arquivo, siga as instruções correspondentes ao formato disponib
 
 ### 1. Extração dos arquivos
 
+**GTConsole em `.zip`:**
+
+```bash
+unzip GTConsole-*.zip
+```
+
+> Se o `unzip` não estiver instalado: `sudo apt install unzip` (Debian/Ubuntu/Kali), `sudo pacman -S unzip` (Arch) ou `sudo dnf install unzip` (Fedora).
+
 **GTConsole 1.14 (.tar.xz):**
 
 ```bash
@@ -56,10 +64,20 @@ python3 GTconsole.py
 
 ### ⚡ Instalação rápida
 
-Para versões distribuídas em `.tar.gz`, você pode executar todas as etapas de uma só vez:
+Para versões distribuídas em `.zip`:
+
+```bash
+unzip GTConsole-*.zip && cd GTConsole-* && chmod +x GTconsole.py && python3 GTconsole.py
+```
+
+Para versões distribuídas em `.tar.gz`:
 
 ```bash
 tar -xzf GTConsole-*.tar.gz && cd GTConsole-* && chmod +x GTconsole.py && python3 GTconsole.py
 ```
 
-**Requisitos:** Python 3 e um terminal compatível com a execução de aplicações Python.
+---
+
+## 🛠️ Instalação completa (recomendada)
+
+O `install.sh` instala as ferramentas usadas pelo GTConsole
